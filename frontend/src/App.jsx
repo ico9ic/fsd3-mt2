@@ -5,9 +5,8 @@ import SubmitComplaint from './pages/SubmitComplaint';
 import Complaints from './pages/Complaints';
 import ComplaintDetails from './pages/ComplaintDetails';
 
-// TODO: Replace with your actual name and roll number before final submission
-const STUDENT_NAME = 'YOUR_NAME';
-const STUDENT_ROLL_NUMBER = 'YOUR_ROLL_NUMBER';
+const STUDENT_NAME = 'ANSH SHARMA';
+const STUDENT_ROLL_NUMBER = '2500320100227';
 
 function App() {
   return (
